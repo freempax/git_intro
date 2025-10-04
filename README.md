@@ -1,1 +1,2 @@
 Paxton Freeman
+freempax@oregonstate.edu
